@@ -328,7 +328,6 @@ Por favor genera el archivo .claude/skills/ask-the-board/SKILL.md con el
 siguiente contenido literal (sustituyendo donde indico):
 
 ---
----
 name: ask-the-board
 description: Convoca a mi consejo asesor virtual de 6 mentores para responder
 a una decisión. Cada mentor responde en su voz auténtica usando su wiki,
